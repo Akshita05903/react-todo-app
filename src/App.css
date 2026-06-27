@@ -1,0 +1,26 @@
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 45px;
+  margin: 20px 0;
+}
+
+.items-container {
+  text-align: left;
+}
+
+.kg-row {
+  margin: 15px 0;
+}
+
+input {
+  width: 100%;
+}
+
+.kg-button {
+  min-width: 80px;
+}
